@@ -205,8 +205,7 @@ I'm interested in starting my career in roles such as:
 # 📫 Connect With Me
 
 -   **Email:** <sravanikuppam54@gmail.com>
--   **GitHub:** Add your GitHub profile link here
--   **LinkedIn:** Add your LinkedIn profile link here
+-   **GitHub:** (https://github.com/sravanikuppam54-hash)
 
 ------------------------------------------------------------------------
 
